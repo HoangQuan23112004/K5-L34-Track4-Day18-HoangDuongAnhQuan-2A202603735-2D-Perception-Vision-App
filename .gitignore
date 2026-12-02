@@ -5,4 +5,7 @@ __pycache__/
 runs/
 .env
 dataset/labels/*.cache
+datasets/
+*.pt
+!models/final.pt
 /yolo26n.pt
