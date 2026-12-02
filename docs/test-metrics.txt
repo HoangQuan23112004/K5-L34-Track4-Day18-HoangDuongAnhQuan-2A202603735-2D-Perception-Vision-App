@@ -1,0 +1,23 @@
+=== KET QUA DANH GIA TAP TEST (HELD-OUT) ===
+Weights      : models/final.pt
+Data YAML    : data/ppe_data.yaml
+So anh test  : 163
+Nguong conf  : 0.20 (chot tren tap val)
+
+Ket qua test: mAP50 = 0.7863
+mAP50-95 (All classes)       : 0.5964
+Precision (YOLO val, All)    : 0.8886
+Recall (YOLO val, All)       : 0.7757
+
+--- Nhom vi pham an toan (no_helmet, no_vest, ...) @ IoU=0.50 ---
+Violation Precision          : 0.7327 (TP=433, FP=158)
+Violation Recall             : 0.7504 (TP=433, FN=144)
+Violation F1                 : 0.7414
+Violation F2                 : 0.7468
+
+--- Muc anh (Anh co canh bao vi pham hay khong) ---
+Image-level Violation Recall : 0.9627 (TP=129, FN=5)
+Image-level Violation Prec   : 0.9847 (TP=129, FP=2, TN=27)
+
+So anh co loi tren test      : 123 / 163
+Anh loi da luu               : 6 anh tai docs/errors

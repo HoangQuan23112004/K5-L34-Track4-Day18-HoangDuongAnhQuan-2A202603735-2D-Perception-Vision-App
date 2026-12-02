@@ -1,0 +1,80 @@
+{
+  "source": "Ultralytics Construction-PPE (https://docs.ultralytics.com/datasets/detect/construction-ppe/)",
+  "license": "AGPL-3.0 (Ultralytics dataset distribution)",
+  "split_mode": "val_grouped_split_seed_42",
+  "seed": 42,
+  "data_yaml": "data/ppe_data.yaml",
+  "num_classes": 12,
+  "names": {
+    "0": "helmet",
+    "1": "gloves",
+    "2": "vest",
+    "3": "boots",
+    "4": "goggles",
+    "5": "Person",
+    "6": "no_helmet",
+    "7": "no_goggle",
+    "8": "no_gloves",
+    "9": "no_boots",
+    "10": "forklift",
+    "11": "no_vest"
+  },
+  "splits": {
+    "train": {
+      "num_images": 800,
+      "num_boxes": 11902,
+      "empty_images": 0,
+      "class_counts": {
+        "Person": 1962,
+        "boots": 2003,
+        "forklift": 275,
+        "gloves": 1548,
+        "goggles": 612,
+        "helmet": 1282,
+        "no_boots": 569,
+        "no_gloves": 839,
+        "no_goggle": 265,
+        "no_helmet": 634,
+        "no_vest": 437,
+        "vest": 1476
+      }
+    },
+    "val": {
+      "num_images": 37,
+      "num_boxes": 778,
+      "empty_images": 0,
+      "class_counts": {
+        "Person": 156,
+        "boots": 142,
+        "forklift": 17,
+        "gloves": 50,
+        "helmet": 98,
+        "no_boots": 31,
+        "no_gloves": 57,
+        "no_goggle": 13,
+        "no_helmet": 59,
+        "no_vest": 35,
+        "vest": 120
+      }
+    },
+    "test": {
+      "num_images": 163,
+      "num_boxes": 2183,
+      "empty_images": 0,
+      "class_counts": {
+        "Person": 325,
+        "boots": 339,
+        "forklift": 56,
+        "gloves": 331,
+        "goggles": 139,
+        "helmet": 196,
+        "no_boots": 147,
+        "no_gloves": 146,
+        "no_goggle": 69,
+        "no_helmet": 120,
+        "no_vest": 95,
+        "vest": 220
+      }
+    }
+  }
+}
